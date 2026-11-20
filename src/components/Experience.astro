@@ -1,10 +1,11 @@
 ---
 import { Image } from 'astro:assets';
 import { experience } from '../data/site';
+import mercor from '../assets/orgs/mercor.png';
 import triskele from '../assets/orgs/triskele.png';
 import latrobe from '../assets/orgs/latrobe.png';
 
-const logos = { triskele, latrobe };
+const logos = { mercor, triskele, latrobe };
 ---
 
 <section class="section" id="experience" data-ambient="globe" aria-labelledby="experience-title">
@@ -100,6 +101,9 @@ const logos = { triskele, latrobe };
     width: 8px;
     height: 1px;
     background: var(--muted);
+  }
+  .job:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
   .job .tags {
     display: flex;

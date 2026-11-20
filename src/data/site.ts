@@ -256,11 +256,25 @@ export const experience: {
   org: string;
   place: string;
   when: string;
-  logo: 'triskele' | 'latrobe';
+  logo: 'mercor' | 'triskele' | 'latrobe';
   note?: string;
   points: string[];
   tools: string[];
 }[] = [
+  {
+    role: 'AI Red Team Specialist',
+    org: 'Mercor',
+    place: 'Remote',
+    when: 'Jan 2026 – Present',
+    logo: 'mercor',
+    points: [
+      'Red-team conversational AI models and agents, writing adversarial prompts to find jailbreaks, prompt injections, misuse cases and unsafe behaviour.',
+      'Test multi-turn, role-play and obfuscated attacks, from persona hijacking to encoding tricks and indirect injection.',
+      'Evaluate responses against safety policies and severity rubrics, and annotate each failure as training data for model safety.',
+      'Write clear, reproducible vulnerability reports that go through the project’s quality review.',
+    ],
+    tools: ['AI red teaming', 'Prompt injection', 'Jailbreak testing', 'Adversarial testing', 'LLM safety evaluation'],
+  },
   {
     role: 'Detection Engineer Intern',
     org: 'Triskele Labs',
@@ -333,6 +347,12 @@ export const path: PathEntry[] = [
     title: 'Azure SOC AI-enhanced homelab',
     where: 'Own project',
     text: 'A cloud SOC on Microsoft Sentinel and Defender XDR, with 155 KQL queries, six response playbooks and AI-written incident summaries.',
+  },
+  {
+    when: 'Jan 2026 – Present',
+    title: 'AI Red Team Specialist',
+    where: 'Mercor · Remote',
+    text: 'Contract AI red teaming: adversarial prompts against AI models and agents, with every failure written up and reviewed.',
   },
   {
     when: 'Jan – Oct 2026',
