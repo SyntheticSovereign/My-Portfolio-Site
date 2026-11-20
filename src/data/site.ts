@@ -162,7 +162,7 @@ export const profile = {
     'Before my Master of Cybersecurity at La Trobe, I studied computer science in Dhaka and spent two years researching how blockchain can make systems more secure and transparent, work published in two IEEE conference papers.',
   ],
   offClock:
-    'Gaming, mostly Counter-Strike, New World and Enshrouded. Away from the screen I love sightseeing, and Melbourne keeps giving me new places to explore.',
+    'Gaming, mostly Counter-Strike, New World and Enshrouded. Away from the screen I love sightseeing, and Australia keeps giving me new places to explore.',
 };
 
 export interface PathEntry {
