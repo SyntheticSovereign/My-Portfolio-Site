@@ -76,9 +76,6 @@ const ogImage = new URL('/og.png?v=4', Astro.site).href;
             <Icon name="sound-off" class="i-off" />
             <Icon name="sound-on" class="i-on" />
           </button>
-          <a class="btn btn-solid topbar-cta" href={person.resume} download>
-            <Icon name="download" /> Download résumé
-          </a>
           <button class="icon-btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="menu" aria-label="Open menu">
             <Icon name="menu" />
           </button>
@@ -92,7 +89,6 @@ const ogImage = new URL('/og.png?v=4', Astro.site).href;
           {nav.map((n) => <li><a href={n.href} data-menu-link>{n.label}</a></li>)}
         </ul>
       </nav>
-      <a class="btn btn-solid" href={person.resume} download><Icon name="download" /> Download résumé</a>
     </div>
 
     <main id="main">
@@ -283,8 +279,7 @@ const ogImage = new URL('/og.png?v=4', Astro.site).href;
   }
 
   @media (max-width: 1180px) {
-    .topnav,
-    .topbar-cta {
+    .topnav {
       display: none;
     }
     .menu-btn {
