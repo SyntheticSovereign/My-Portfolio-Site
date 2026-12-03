@@ -41,6 +41,7 @@ import Icon from './Icon.astro';
     </ol>
     <p class="pubs-more">
       <a class="link" href={person.scholar} target="_blank" rel="noopener noreferrer">Google Scholar profile <Icon name="arrow" class="arrow" /></a>
+      <a class="link" href={person.orcid} target="_blank" rel="noopener noreferrer">ORCID 0000-0002-8520-7099 <Icon name="arrow" class="arrow" /></a>
     </p>
   </div>
 </section>
@@ -124,6 +125,9 @@ import Icon from './Icon.astro';
     font-size: 0.76rem;
   }
   .pubs-more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
     margin-top: 28px;
   }
   @media (hover: hover) and (pointer: fine) {

@@ -6,6 +6,7 @@ export const person = {
   linkedin: 'https://www.linkedin.com/in/tanvir-ahmed-aadeef/',
   github: 'https://github.com/SyntheticSovereign',
   scholar: 'https://scholar.google.com/citations?user=YSsWnuUAAAAJ',
+  orcid: 'https://orcid.org/0000-0002-8520-7099',
   lede:
     'I break my own defences before attackers do, from endpoints to LLMs, and architect systems resilient to dynamic agentic attacks.',
 };

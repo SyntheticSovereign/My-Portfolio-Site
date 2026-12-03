@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { person } from '../data/site';
+import { personSchema } from '../data/schema';
 import Icon from '../components/Icon.astro';
 
 interface Props {
@@ -46,6 +47,7 @@ const ogImage = new URL('/og.png?v=4', Astro.site).href;
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {home && <script type="application/ld+json" is:inline set:html={JSON.stringify(personSchema)} />}
     <script is:inline>
       document.documentElement.classList.add('js');
       try {
