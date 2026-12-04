@@ -2,6 +2,11 @@
 // Every fact here is also on the visible site; keep the two in sync.
 import { person, publications } from './site';
 
+const WIKIDATA: Record<string, string> = {
+  '10.1109/EUROCON56442.2023.10198929': 'Q142379175',
+  '10.1109/WETICE57085.2023.10477832': 'Q142379367',
+};
+
 const SITE = 'https://tanvirahmedaadeef.com/';
 const PERSON_ID = `${SITE}#person`;
 
@@ -46,7 +51,7 @@ export const personSchema = {
       ],
       knowsLanguage: ['English', 'Bengali'],
       identifier: { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0000-0002-8520-7099', url: person.orcid },
-      sameAs: [person.orcid, person.scholar, person.linkedin, person.github],
+      sameAs: [person.orcid, 'https://www.wikidata.org/wiki/Q142379031', person.scholar, person.linkedin, person.github],
       subjectOf: {
         '@type': 'Article',
         headline: 'Innovation Sprint 2025 Awards Night',
@@ -76,7 +81,7 @@ export const personSchema = {
       headline: p.title,
       name: p.title,
       url: `https://doi.org/${p.doi}`,
-      sameAs: `https://doi.org/${p.doi}`,
+      sameAs: [`https://doi.org/${p.doi}`, ...(WIKIDATA[p.doi] ? [`https://www.wikidata.org/wiki/${WIKIDATA[p.doi]}`] : [])],
       identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: p.doi },
       author: p.authors.map((a) => (a === person.name ? { '@id': PERSON_ID } : { '@type': 'Person', name: a })),
       description: `Published at ${p.venue}, ${p.place}, ${p.when}.`,
